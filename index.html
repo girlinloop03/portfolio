@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nang Shwe Sin Thun (Anna)</title>
+<meta name="claude:search" content="Personal portfolio website for Nang Shwe Sin Thun (Anna), a sales and marketing professional who builds with AI. One scrolling page with an introduction, projects, work experience, skills and contact links. Plain white layout with one plum accent colour and a small line-drawn logo.">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+/* COLOURS: change a colour here and it changes everywhere */
+:root{color-scheme:light;
+--bg:#ffffff;--ink:#1f1a1d;--line:#dcd5d9;
+--plum:#6b2458;--deep:#6b2458}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;color-scheme:light;background:var(--bg);color:var(--ink);font:17px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(40px,5vw,64px) max(20px,calc((100% - 960px)/2))}
+h1,h2,h3{line-height:1.08;margin:0;text-wrap:balance}
+h1{font-size:clamp(34px,5vw,46px);font-weight:800}h2{font-size:clamp(26px,3.4vw,32px);font-weight:700}h3{font-size:20px}
+p{margin:12px 0 0;max-width:62ch}a{color:inherit}a:focus-visible{outline:3px solid var(--plum);outline-offset:3px}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:8px;background:var(--deep);color:#fff;font-weight:700;text-decoration:none}
+.btn.alt{background:transparent;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
+.rule,footer{border-top:1px solid var(--line)}
+.row{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<!-- 1. TOP: menu and introduction -->
+<style>
+nav{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0 20px;padding:12px max(20px,calc((100% - 960px)/2));border-bottom:1px solid var(--line)}
+nav a{display:inline-flex;align-items:center;gap:10px;min-height:44px;text-decoration:none;font-weight:500}
+nav a:hover{text-decoration:underline}nav div{display:flex;gap:18px}
+.hero{padding-block:clamp(36px,5vw,64px)}.hero p{font-size:19px}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(220px,320px);gap:32px 64px;align-items:center}
+.me{display:block;width:100%;height:auto;border-radius:8px}.hero .role{font-weight:700;color:var(--plum)}
+@media(max-width:680px){.hero{grid-template-columns:minmax(0,1fr)}.me{max-width:300px}}
+</style>
+<header>
+  <nav aria-label="Main">
+    <a href="#top"><!-- Loopy, my studio logo --><img src="loopy.png" width="46" height="40" alt=""><b>Nang Shwe Sin Thun (Anna)</b></a>
+    <div><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#contact">Contact</a></div>
+  </nav>
+  <div class="band hero" id="top">
+    <div>
+    <h1>Who I am and what I'm building</h1>
+    <p class="role">E-commerce sales and marketing, AI-assisted builder</p>
+    <p>Hello, I'm Nang Shwe Sin Thun, but you can call me Anna. I sold and marketed products online for two and a half years. Now I also build websites and small tools with AI.</p>
+    <div class="row"><a class="btn" href="#projects">See my projects</a><a class="btn alt" href="#contact">Contact me</a></div>
+    </div>
+    <!-- My photo: to change it, replace the file anna.jpg -->
+    <img class="me" src="anna.jpg" width="1000" height="1400" alt="Anna smiling in her graduation cap and gown, holding flowers and a teddy bear">
+  </div>
+</header>
+
+<main>
+<!-- 2. ABOUT ME -->
+<style>
+.about{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:32px 64px}
+.facts{margin:0;display:grid;gap:18px}.facts div{display:grid;grid-template-columns:112px minmax(0,1fr);align-items:center;gap:16px}
+.facts dt{font-size:32px;font-weight:800;line-height:1;color:var(--plum)}.facts dd{margin:0}
+</style>
+<section class="band rule about" id="about">
+  <div>
+    <h2>About me</h2>
+    <p>I'm from Myanmar and I live and work in Singapore. My degree is in Business Administration, and the part of the job I love most is marketing: planning a promotion, designing the poster and watching customers respond.</p>
+    <p>I started early. While I was at university in Yangon, my brothers and I ran a small weekend business selling Shan food, the traditional food of Shan State in Myanmar.</p>
+    <p>I started learning computer science because of AI. I bring the idea and the direction, and I use AI to help me write the code. In the evenings I build under my own name, In The Loop Studio.</p>
+  </div>
+  <dl class="facts">
+    <div><dt>Top 3</dt><dd>sales performer in my team at Convergent Myanmar</dd></div>
+    <div><dt>2.5</dt><dd>years in e-commerce sales and marketing</dd></div>
+    <div><dt>4</dt><dd>languages: Burmese (native), English (proficient), Thai (intermediate) and Chinese (basic)</dd></div>
+  </dl>
+</section>
+
+<!-- 3. PROJECTS: to add one, copy one <li> block and change the words -->
+<style>
+.list{list-style:none;margin:24px 0 0;padding:0}
+.list li{display:grid;grid-template-columns:190px minmax(0,1fr);gap:4px 32px;padding:22px 0;border-top:1px solid var(--line)}
+.list li>:first-child{font-weight:700;color:var(--plum)}.list p{margin-top:6px}.list .btn{margin-top:16px}
+@media(max-width:640px){.list li{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band rule" id="projects">
+  <h2>Projects</h2>
+  <ul class="list">
+    <li><span>Live website</span><article><h3>The Birth of Claude</h3><p>The history of the AI assistant Claude, told with simple visuals and short summaries for people new to AI. I made it in English and Burmese.</p><a class="btn" href="https://girlinloop03.github.io/birth-of-claude/" target="_blank" rel="noopener">Visit the website</a></article></li>
+    <li><span>Live website</span><article><h3>Co-Intelligence book summary</h3><p>Chapter-by-chapter notes on Ethan Mollick's book about working with AI, in English and Burmese, with a glossary of tech terms.</p><a class="btn" href="https://girlinloop03.github.io/co-intelligence/" target="_blank" rel="noopener">Visit the website</a></article></li>
+    <li><span>Working</span><article><h3>Up to Date, a news bot</h3><p>A Telegram bot that sends me a short news summary every morning. It runs by itself on GitHub Actions and uses the Google Gemini API to write the summary.</p></article></li>
+    <li><span>In progress</span><article><h3>IELTS self-study kit</h3><p>A kit that helps people practise IELTS Writing and Reading on their own with AI.</p></article></li>
+  </ul>
+</section>
+
+<!-- 4. EXPERIENCE -->
+<section class="band rule" id="experience">
+  <h2>Experience</h2>
+  <ul class="list">
+    <li><time>May 2026 – now</time><div><h3>Public Relations Officer</h3><p>Yao Heng Builder, Singapore. Resident communication, reports, daily site coordination and project manager support.</p></div></li>
+    <li><time>May 2023 – Oct 2025</time><div><h3>E-commerce Sales</h3><p>Convergent Myanmar, Yangon. <strong>Top 3 sales performer in the team.</strong> B2B partner relationships, quotations and project follow-up. Listings, pricing, bundle offers, online promotions and poster design.</p></div></li>
+    <li><time>Feb – Apr 2023</time><div><h3>Business Operations Intern</h3><p>Convergent Myanmar, Yangon. HR, Finance, Sales and Administration.</p></div></li>
+  </ul>
+</section>
+
+<!-- 5. EDUCATION -->
+<section class="band rule" id="education">
+  <h2>Education</h2>
+  <ul class="list">
+    <li><time>2023 – 2024</time><div><h3>BA (Hons) Business Administration</h3><p>University of Hertfordshire, UK</p></div></li>
+    <li><time>2019 – 2023</time><div><h3>Pearson BTEC Level 5 HND in Business</h3><p>Strategy First International College, Myanmar</p></div></li>
+    <li><time>2022 – 2025</time><div><h3>BA (Myanmar)</h3><p>University of East Yangon, Myanmar</p></div></li>
+  </ul>
+</section>
+
+<!-- 6. SKILLS AND LEARNING -->
+<style>
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:28px 48px;margin-top:28px}
+</style>
+<section class="band rule skills" id="skills">
+  <h2>Skills and learning</h2>
+  <div class="cols">
+    <div><h3>Sales and marketing</h3><p>Product listings, pricing, promotions, B2B partnerships, quotations, customer service, poster design in Canva</p></div>
+    <div><h3>Office and admin</h3><p>Excel, Word, PowerPoint, Google Sheets, QuickBooks, reports and documentation</p></div>
+    <div><h3>Building with AI</h3><p>Websites and simple automations made with AI tools. I'm learning Python, HTML and CSS through Harvard's CS50x, in progress.</p></div>
+  </div>
+</section>
+</main>
+
+<!-- 7. CONTACT -->
+<footer class="band" id="contact">
+  <h2>Let's talk</h2>
+  <p>I love talking about e-commerce, marketing and building with AI. LinkedIn is the best place to reach me.</p>
+  <div class="row"><a class="btn" href="https://linkedin.com/in/nang-shwe-sin-thun-246149311" target="_blank" rel="noopener">Message me on LinkedIn</a><a class="btn alt" href="https://github.com/girlinloop03" target="_blank" rel="noopener">See my GitHub</a></div>
+  <p style="margin-top:48px;font-size:15px">In The Loop Studio. Stay curious. Stay in the loop.</p>
+</footer>
+</body>
+</html>
